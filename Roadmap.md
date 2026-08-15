@@ -1,0 +1,64 @@
+# Implement from RadDB
+## Machines
+
+- [x] Create machine
+- [ ] Edit machine
+- [ ] Delete machine
+- [ ] Create op notes
+- [ ] Edit op notes
+- [ ] Delete op notes
+- [x] Create tube
+- [ ] Edit tube
+- [ ] Delete tube
+- [ ] Test equipment calibration dates
+
+## Surveys
+- [ ] Survey report links
+- [ ] Survey report uploads
+- [ ] Create surveys
+- [ ] Edit surveys
+- [ ] Cancel surveys
+
+## Reports/Dashboards
+
+- [ ] Annual survey report
+- [ ] Survey status dashboard
+
+## Command line utilities
+### Lookup tables
+
+- [ ] Add lookup table item
+- [ ] Edit lookup table item
+- [ ] Delete lookup table item
+
+### Machine
+
+- [ ] Add machine
+- [ ] Edit machine
+- [ ] Delete machine
+
+### Survey
+
+- [ ] Add survey
+- [ ] Edit survey
+- [ ] Cancel survey
+
+### Survey report
+
+- [ ] Add survey report
+- [ ] Edit survey report
+
+### Tube
+
+- [ ] Add tube
+- [ ] Edit tube
+- [ ] Delete tube
+
+# New features
+
+- [ ] Assign surveys to users
+- [ ] Calendar view for surveys
+- [ ] Shielding requests
+- [ ] Maammo continued experience reports
+- [ ] Machine photos
+- [ ] Survey due notifications
