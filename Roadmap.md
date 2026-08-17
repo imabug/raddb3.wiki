@@ -19,6 +19,10 @@
 - [ ] Edit surveys
 - [ ] Cancel surveys
 
+## Survey schedule
+- [ ] Survey schedule filtering and grouping
+- [ ] Untested machines table
+
 ## Reports/Dashboards
 
 - [ ] Annual survey report
