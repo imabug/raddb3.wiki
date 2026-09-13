@@ -22,6 +22,7 @@
 ## Survey schedule
 - [ ] Survey schedule filtering and grouping
 - [ ] Untested machines table
+- [ ] Survey report links
 
 ## Reports/Dashboards
 
