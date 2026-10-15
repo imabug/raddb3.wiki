@@ -13,7 +13,7 @@
 - [ ] Test equipment calibration dates
 
 ## Surveys
-- [ ] Survey report links
+- [x] Survey report links
 - [ ] Survey report uploads
 - [ ] Create surveys
 - [ ] Edit surveys
