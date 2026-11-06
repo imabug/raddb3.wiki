@@ -22,12 +22,12 @@
 ## Survey schedule
 - [ ] Survey schedule filtering and grouping
 - [ ] Untested machines table
-- [ ] Survey report links
+- [X] Survey report links
 
 ## Reports/Dashboards
 
 - [ ] Annual survey report
-- [ ] Survey status dashboard
+- [X] Survey status dashboard
 
 ## Command line utilities
 ### Lookup tables
