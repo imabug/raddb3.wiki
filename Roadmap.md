@@ -1,16 +1,16 @@
 # Implement from RadDB
 ## Machines
 
-- [x] Create machine
-- [ ] Edit machine
+- [X] Create machine
+- [X] Edit machine
 - [ ] Delete machine
 - [ ] Create op notes
 - [ ] Edit op notes
 - [ ] Delete op notes
-- [x] Create tube
-- [ ] Edit tube
+- [X] Create tube
+- [X] Edit tube
 - [ ] Delete tube
-- [x] Test equipment calibration dates
+- [X] Test equipment calibration dates
 
 ## Surveys
 - [x] Survey report links
@@ -26,7 +26,7 @@
 
 ## Reports/Dashboards
 
-- [ ] Annual survey report
+- [X] Annual survey report
 - [X] Survey status dashboard
 
 ## Command line utilities
