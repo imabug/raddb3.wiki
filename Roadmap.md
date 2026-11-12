@@ -10,7 +10,7 @@
 - [x] Create tube
 - [ ] Edit tube
 - [ ] Delete tube
-- [ ] Test equipment calibration dates
+- [x] Test equipment calibration dates
 
 ## Surveys
 - [x] Survey report links
