@@ -3,13 +3,15 @@
 
 - [X] Create machine
 - [X] Edit machine
-- [ ] Delete machine
+- [X] Delete machine/tube(s)
+- [ ] Restore machine/tube(s)
 - [ ] Create op notes
 - [ ] Edit op notes
 - [ ] Delete op notes
 - [X] Create tube
 - [X] Edit tube
 - [ ] Delete tube
+- [ ] Restore tube
 - [X] Test equipment calibration dates
 
 ## Surveys
