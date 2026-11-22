@@ -65,6 +65,7 @@
 
 - [ ] Assign surveys to users
 - [ ] Calendar view for surveys
+- [ ] Send email when surveys are scheduled
 - [ ] Shielding requests
 - [ ] Maammo continued experience reports
 - [ ] Machine photos
