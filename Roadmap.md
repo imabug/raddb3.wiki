@@ -16,7 +16,7 @@
 
 ## Surveys
 - [x] Survey report links
-- [ ] Survey report uploads
+- [x] Survey report uploads
 - [ ] Create surveys
 - [ ] Edit surveys
 - [ ] Cancel surveys
