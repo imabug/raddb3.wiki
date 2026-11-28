@@ -17,9 +17,9 @@
 ## Surveys
 - [x] Survey report links
 - [x] Survey report uploads
-- [ ] Create surveys
-- [ ] Edit surveys
-- [ ] Cancel surveys
+- [x] Create surveys
+- [X] Edit surveys
+- [x] Cancel surveys
 
 ## Survey schedule
 - [ ] Survey schedule filtering and grouping
