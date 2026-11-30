@@ -5,9 +5,9 @@
 - [X] Edit machine
 - [X] Delete machine/tube(s)
 - [ ] Restore machine/tube(s)
-- [ ] Create op notes
-- [ ] Edit op notes
-- [ ] Delete op notes
+- [x] Create op notes
+- [x] Edit op notes
+- [x] Delete op notes
 - [X] Create tube
 - [X] Edit tube
 - [ ] Delete tube
