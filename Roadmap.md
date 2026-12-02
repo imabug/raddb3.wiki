@@ -63,7 +63,7 @@
 
 ## New features
 
-- [ ] Assign surveys to users
+- [x] Assign surveys to users
 - [ ] Calendar view for surveys
 - [ ] Send email when surveys are scheduled
 - [ ] Shielding requests
