@@ -18,6 +18,7 @@
 - [x] Survey report links
 - [x] Survey report uploads
 - [x] Create surveys
+- [ ] Create survey for machine ID
 - [X] Edit surveys
 - [x] Cancel surveys
 
