@@ -3,7 +3,8 @@
 - [x] Add/edit/delete/restore from lookup tables
 - [x] User/role management
 
-## Machines
+## Application
+### Machines
 - [X] Create machine
 - [X] Edit machine
 - [X] Delete machine/tube(s)
@@ -17,7 +18,7 @@
 - [ ] Restore tube
 - [X] Test equipment calibration dates
 
-## Surveys
+### Surveys
 - [x] Survey report links
 - [x] Survey report uploads
 - [x] Create surveys
@@ -25,12 +26,12 @@
 - [X] Edit surveys
 - [x] Cancel surveys
 
-## Survey schedule
+### Survey schedule
 - [ ] Survey schedule filtering and grouping
 - [x] Untested machines table
 - [X] Survey report links
 
-## Reports/Dashboards
+### Reports/Dashboards
 
 - [X] Annual survey report
 - [X] Survey status dashboard
