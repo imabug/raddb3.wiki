@@ -1,6 +1,9 @@
 # Implement from RadDB
-## Machines
+## Administration pages
+- [x] Add/edit/delete/restore from lookup tables
+- [x] User/role management
 
+## Machines
 - [X] Create machine
 - [X] Edit machine
 - [X] Delete machine/tube(s)
