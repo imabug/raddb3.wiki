@@ -16,8 +16,8 @@
 - [x] Delete op notes
 - [X] Create tube
 - [X] Edit tube
-- [ ] Delete tube
-- [ ] Restore tube
+- [x] Delete tube
+- [x] Restore tube
 - [X] Test equipment calibration dates
 
 ### Surveys
