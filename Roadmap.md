@@ -9,7 +9,8 @@
 - - [ ] Create tube when new machine is created
 - [X] Edit machine
 - [X] Delete machine/tube(s)
-- [ ] Restore machine/tube(s)
+- [x] Restore machine
+- - [ ] Restore tubes when a machine is restored
 - [x] Create op notes
 - [x] Edit op notes
 - [x] Delete op notes
