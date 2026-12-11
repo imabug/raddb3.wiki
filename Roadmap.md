@@ -6,6 +6,7 @@
 ## Application
 ### Machines
 - [X] Create machine
+- - [ ] Create tube when new machine is created
 - [X] Edit machine
 - [X] Delete machine/tube(s)
 - [ ] Restore machine/tube(s)
